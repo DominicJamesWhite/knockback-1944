@@ -1,6 +1,6 @@
-# Recoil Command — Game Design Document
+# Knockback 1944 — Game Design Document
 
-**Working title:** Recoil Command
+**Working title:** Knockback 1944
 **Status:** Draft v0.2 — mechanics & interactions; all §13 design questions resolved (2026-07-16)
 **Engine:** Recoil (Spring RTS fork)
 **Assets:** Spring: 1944 (WWII infantry, armour, weapons, terrain)
